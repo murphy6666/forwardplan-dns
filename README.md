@@ -61,4 +61,4 @@ The interface sketches an optional premium service concept for expert change rev
 
 ## License
 
-No license has been selected or included yet. The repository is public for inspection, but its contents are not licensed for reuse. Add the maintainer's chosen license before accepting contributions or describing the project as open-source licensed.
+ForwardPlan is released under the [MIT License](LICENSE).
